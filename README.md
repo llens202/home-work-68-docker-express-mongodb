@@ -75,7 +75,7 @@ CMD ["node", "server.js"]
 Склонуйте репозиторій із GitHub і перейдіть до його папки:
 
 ```bash
-git clone <URL_ВАШОГО_GITHUB_РЕПОЗИТОРІЮ>
+git clone https://github.com/llens202/home-work-68-docker-express-mongodb
 cd home-work-68-docker-express-mongodb
 ```
 
